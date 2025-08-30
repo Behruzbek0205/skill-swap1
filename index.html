@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skill Swap - Ulaning, O‘rganing, O‘sing</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navigatsiya -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <h2>Skill Swap</h2>
+      </div>
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="#home" class="nav-link">Bosh sahifa</a>
+        </li>
+        <li class="nav-item">
+          <a href="#about" class="nav-link">Biz haqimizda</a>
+        </li>
+        <li class="nav-item">
+          <a href="#skills" class="nav-link">Ko‘nikmalar</a>
+        </li>
+        <li class="nav-item">
+          <a href="#" class="nav-link" id="loginBtn">Kirish</a>
+        </li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Xush kelibsiz animatsiya -->
+  <div class="welcome-animation" id="welcomeAnimation">
+    <div class="welcome-content">
+      <h1>Skill Swap’ga xush kelibsiz</h1>
+      <p>Birgalikda ulaning, o‘rganing va o‘sing</p>
+    </div>
+  </div>
+
+  <!-- Asosiy Kontent -->
+  <main>
+    <!-- Qahramon bo‘lim -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Ko‘nikmalarni almashing, aloqalar yarating</h1>
+        <p>Sizga kerak bo‘lgan ko‘nikmalarga ega odamlarni toping va o‘z bilimingizni boshqalar bilan ulashing. O‘rganuvchi va o‘rgatuvchilar jamiyatimizga qo‘shiling.</p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" id="signupBtn">Ro‘yxatdan o‘tish</button>
+          <button class="btn btn-secondary" id="viewBtn">Ko‘rish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Biz haqimizda -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>Skill Swap haqida</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>Skill Swap — bu odamlarni ularning ko‘nikmalari va o‘rganish maqsadlari asosida bog‘laydigan innovatsion platforma. JavaScript bo‘yicha mutaxassismisiz yoki Sun’iy intellektni o‘rganishni xohlaysizmi, biz sizga mukammal sherik topishga yordam beramiz.</p>
+            <p>Bizning platformamiz yordamida siz quyidagilarni qilishingiz mumkin:</p>
+            <ul>
+              <li>O‘zingiz qiziqqan sohada ustozlarni topish</li>
+              <li>O‘z bilimingizni boshqalar bilan ulashish</li>
+              <li>Mazmunli aloqalar o‘rnatish</li>
+              <li>Hamkorlik orqali yangi ko‘nikmalarni o‘rganish</li>
+            </ul>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <h3>1000+</h3>
+              <p>Faol foydalanuvchilar</p>
+            </div>
+            <div class="stat">
+              <h3>50+</h3>
+              <p>Mavjud ko‘nikmalar</p>
+            </div>
+            <div class="stat">
+              <h3>500+</h3>
+              <p>Muvaffaqiyatli almashinuvlar</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ko‘nikmalar bo‘limi -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2>Ko‘nikmangizni toping</h2>
+        <div class="skills-container">
+          <div class="filters">
+            <div class="filter-group">
+              <label for="skillSelect">Ko‘nikma:</label>
+              <select id="skillSelect">
+                <option value="">Barcha ko‘nikmalar</option>
+                <option value="javascript">JavaScript</option>
+                <option value="python">Python</option>
+                <option value="ai">AI / Sun’iy Intellekt</option>
+                <option value="sat">SAT tayyorlov</option>
+                <option value="math">Matematika</option>
+                <option value="design">UI/UX Dizayn</option>
+                <option value="marketing">Raqamli Marketing</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="levelSelect">Daraja:</label>
+              <select id="levelSelect">
+                <option value="">Barcha darajalar</option>
+                <option value="good">Yaxshi</option>
+                <option value="medium">O‘rtacha</option>
+                <option value="hard">Qiyin</option>
+                <option value="expert">Mutaxassis</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" id="filterBtn">Filterni qo‘llash</button>
+          </div>
+          <div class="users-list" id="usersList">
+            <!-- Foydalanuvchilar JavaScript orqali joylashtiriladi -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Skill Swap</h3>
+          <p>Odamlarni bilim va ko‘nikmalar orqali bog‘lash.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Tezkor havolalar</h4>
+          <ul>
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#about">Biz haqimizda</a></li>
+            <li><a href="#skills">Ko‘nikmalar</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Aloqa</h4>
+          <p>Email: info@skillswap.com</p>
+          <p>Telefon: +998 (90) 123-45-67</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Skill Swap. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal oynalar -->
+
+  <!-- Ro‘yxatdan o‘tish / Kirish oynasi -->
+  <div class="modal" id="authModal">
+    <div class="modal-content">
+      <span class="close" id="closeAuthModal">&times;</span>
+      <div class="auth-container">
+        <div class="auth-tabs">
+          <button class="auth-tab active" data-tab="signup">Ro‘yxatdan o‘tish</button>
+          <button class="auth-tab" data-tab="login">Kirish</button>
+        </div>
+
+        <!-- Ro‘yxatdan o‘tish formasi -->
+        <form id="signupForm" class="auth-form active">
+          <h2>Hisob yaratish</h2>
+          <div class="form-group">
+            <label for="signupName">To‘liq ism</label>
+            <input type="text" id="signupName" required>
+          </div>
+          <div class="form-group">
+            <label for="signupEmail">Email</label>
+            <input type="email" id="signupEmail" required>
+          </div>
+          <div class="form-group">
+            <label for="signupPhone">Telefon raqam</label>
+            <input type="tel" id="signupPhone" required>
+          </div>
+          <div class="form-group">
+            <label for="signupPassword">Parol</label>
+            <input type="password" id="signupPassword" required>
+          </div>
+          <button type="submit" class="btn btn-primary">Ro‘yxatdan o‘tish</button>
+          <div class="social-auth">
+            <p>Yoki quyidagilar bilan kirish:</p>
+            <button type="button" class="btn btn-google">
+              <i class="fab fa-google"></i> Google
+            </button>
+          </div>
+        </form>
+
+        <!-- Kirish formasi -->
+        <form id="loginForm" class="auth-form">
+          <h2>Xush kelibsiz</h2>
+          <div class="form-group">
+            <label for="loginEmail">Email yoki Telefon</label>
+            <input type="text" id="loginEmail" required>
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Parol</label>
+            <input type="password" id="loginPassword" required>
+          </div>
+          <button type="submit" class="btn btn-primary">Kirish</button>
+          <div class="social-auth">
+            <p>Yoki quyidagilar bilan kirish:</p>
+            <button type="button" class="btn btn-google">
+              <i class="fab fa-google"></i> Google
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Foydalanuvchi profili oynasi -->
+  <div class="modal" id="profileModal">
+    <div class="modal-content profile-modal">
+      <span class="close" id="closeProfileModal">&times;</span>
+      <div class="profile-container">
+        <div class="profile-header">
+          <div class="profile-avatar">
+            <img src="https://via.placeholder.com/100" alt="Foydalanuvchi rasmi" id="profileAvatar">
+          </div>
+          <div class="profile-info">
+            <h2 id="profileName">Foydalanuvchi ismi</h2>
+            <p id="profileLocation">Joylashuv</p>
+            <div class="profile-skills" id="profileSkills">
+              <!-- Ko‘nikmalar JavaScript orqali qo‘yiladi -->
+            </div>
+          </div>
+        </div>
+        <div class="profile-details">
+          <h3>Haqida</h3>
+          <p id="profileAbout">Foydalanuvchi haqida ma’lumot shu yerda ko‘rsatiladi.</p>
+          <h3>Ko‘nikmalar va darajalar</h3>
+          <div class="skills-grid" id="profileSkillsGrid">
+            <!-- Grid JS orqali to‘ldiriladi -->
+          </div>
+        </div>
+        <div class="profile-actions">
+          <button class="btn btn-secondary" id="goBackBtn">Orqaga qaytish</button>
+          <button class="btn btn-primary" id="sendRequestBtn">So‘rov yuborish</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tasdiqlash oynasi -->
+  <div class="modal" id="confirmModal">
+    <div class="modal-content confirm-modal">
+      <h3>So‘rovni tasdiqlash</h3>
+      <p>So‘rov yuborishni xohlaysizmi?</p>
+      <div class="confirm-actions">
+        <button class="btn btn-secondary" id="confirmNo">Yo‘q</button>
+        <button class="btn btn-primary" id="confirmYes">Ha</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Foydalanuvchi boshqaruv paneli -->
+  <div class="modal" id="dashboardModal">
+    <div class="modal-content dashboard-modal">
+      <span class="close" id="closeDashboardModal">&times;</span>
+      <div class="dashboard-container">
+        <div class="dashboard-header">
+          <h2>Xush kelibsiz, <span id="dashboardUserName">Foydalanuvchi</span>!</h2>
+          <div class="dashboard-actions">
+            <div class="social-links">
+              <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="notifications">
+              <i class="fas fa-bell"></i>
+              <span class="notification-count" id="notificationCount">0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-content">
+          <div class="profile-edit">
+            <h3>Profilni tahrirlash</h3>
+            <form id="profileEditForm">
+              <div class="form-group">
+                <label for="editName">Ism</label>
+                <input type="text" id="editName" required>
+              </div>
+              <div class="form-group">
+                <label for="editBio">Qisqacha ma’lumot</label>
+                <textarea id="editBio" rows="3"></textarea>
+              </div>
+              <div class="form-group">
+                <label for="editLocation">Joylashuv</label>
+                <input type="text" id="editLocation">
+              </div>
+              <button type="submit" class="btn btn-primary">Yangilash</button>
+            </form>
+          </div>
+
+          <div class="accepted-requests">
+            <h3>Qabul qilingan so‘rovlar</h3>
+            <div class="requests-list" id="acceptedRequestsList">
+              <!-- So‘rovlar JS orqali qo‘yiladi -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chat oynasi -->
+  <div class="modal" id="chatModal">
+    <div class="modal-content chat-modal">
+      <span class="close" id="closeChatModal">&times;</span>
+      <div class="chat-container">
+        <div class="chat-header">
+          <h3><span id="chatUserName">Foydalanuvchi</span> bilan chat</h3>
+          <button class="btn btn-primary" id="startCallBtn">
+            <i class="fas fa-phone"></i> Qo‘ng‘iroq qilish
+          </button>
+        </div>
+
+        <div class="chat-body">
+          <div class="messages" id="messagesContainer">
+            <!-- Xabarlar JS orqali qo‘yiladi -->
+          </div>
+          <div class="message-input">
+            <input type="text" id="messageInput" placeholder="Xabaringizni yozing...">
+            <button class="btn btn-primary" id="sendMessageBtn">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Video qo‘ng‘iroq oynasi -->
+  <div class="modal" id="videoCallModal">
+    <div class="modal-content video-call-modal">
+      <div class="video-call-container">
+        <div class="video-window">
+          <video id="localVideo" autoplay muted></video>
+          <video id="remoteVideo" autoplay></video>
+        </div>
+
+        <div class="call-controls">
+          <button class="control-btn" id="muteBtn">
+            <i class="fas fa-microphone"></i>
+          </button>
+          <button class="control-btn" id="cameraBtn">
+            <i class="fas fa-video"></i>
+          </button>
+          <button class="control-btn" id="shareBtn">
+            <i class="fas fa-desktop"></i>
+          </button>
+          <button class="control-btn end-call" id="endCallBtn">
+            <i class="fas fa-phone-slash"></i>
+          </button>
+        </div>
+
+        <div class="chat-sidebar">
+          <div class="chat-messages" id="callChatMessages">
+            <!-- Qo‘ng‘iroq paytidagi xabarlar -->
+          </div>
+          <div class="chat-input">
+            <input type="text" id="callMessageInput" placeholder="Xabar yozing...">
+            <button id="sendCallMessageBtn">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
